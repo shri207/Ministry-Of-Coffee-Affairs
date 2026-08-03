@@ -1,0 +1,6 @@
+{
+  "name": "Ministry Of Coffee Affairs",
+  "description": "Premium Coffee Shop, Handcrafted Food & Late-Night Destination in Madhapur, Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

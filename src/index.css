@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-playfair {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  .font-cormorant {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+  .font-manrope {
+    font-family: 'Manrope', system-ui, sans-serif;
+  }
+  .font-inter {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+:root {
+  --bg-primary: #2A1408;
+  --bg-secondary: #3B1F10;
+  --accent-gold: #C89B52;
+  --cream: #F6F1EA;
+  --coffee-foam: #E8D8C3;
+  --text-muted: #BFAE97;
+  --success: #6E8B57;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #2A1408;
+}
+::-webkit-scrollbar-thumb {
+  background: #3B1F10;
+  border-radius: 4px;
+  border: 1px solid #C89B52/30;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C89B52;
+}
+
+/* Glassmorphism effects */
+.glass-panel {
+  background: rgba(59, 31, 16, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(200, 155, 82, 0.18);
+}
+
+.glass-panel-gold {
+  background: rgba(42, 20, 8, 0.75);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(200, 155, 82, 0.3);
+}
+
+.glass-nav {
+  background: rgba(42, 20, 8, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(200, 155, 82, 0.15);
+}
+
+/* Gold glow */
+.gold-glow {
+  box-shadow: 0 0 25px rgba(200, 155, 82, 0.15);
+}
+
+.gold-glow-lg {
+  box-shadow: 0 0 45px rgba(200, 155, 82, 0.25);
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(to right, rgba(200, 155, 82, 0.1), rgba(200, 155, 82, 0.8), rgba(200, 155, 82, 0.1)) 1;
+}
+
+/* Subtle background noise texture */
+.bg-coffee-pattern {
+  background-image: radial-gradient(rgba(200, 155, 82, 0.08) 1px, transparent 0);
+  background-size: 32px 32px;
+}
+
+/* Hide scrollbar for clean horizontal scrolling components */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
